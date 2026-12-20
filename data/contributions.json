@@ -1,9 +1,9 @@
 {
   "user": "geezkiran",
-  "total": 3916,
-  "from": "2025-12-14",
-  "to": "2026-12-19",
-  "fetched": "2026-12-19T12:12:44Z",
+  "total": 3918,
+  "from": "2025-12-21",
+  "to": "2026-12-20",
+  "fetched": "2026-12-20T12:21:17Z",
   "current_streak": 80,
   "longest_streak": 80,
   "best_day": {
@@ -11,41 +11,6 @@
     "count": 156
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "level": 0,
@@ -1864,7 +1829,12 @@
     {
       "date": "2026-12-19",
       "level": 1,
-      "count": 2
+      "count": 4
+    },
+    {
+      "date": "2026-12-20",
+      "level": 0,
+      "count": 0
     }
   ]
 }
