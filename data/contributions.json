@@ -1,11 +1,11 @@
 {
   "user": "geezkiran",
-  "total": 3918,
+  "total": 3931,
   "from": "2025-12-21",
-  "to": "2026-12-20",
-  "fetched": "2026-12-20T12:21:17Z",
-  "current_streak": 80,
-  "longest_streak": 80,
+  "to": "2026-12-21",
+  "fetched": "2026-12-21T15:28:16Z",
+  "current_streak": 82,
+  "longest_streak": 82,
   "best_day": {
     "date": "2026-03-26",
     "count": 156
@@ -1833,8 +1833,13 @@
     },
     {
       "date": "2026-12-20",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-21",
+      "level": 1,
+      "count": 12
     }
   ]
 }
